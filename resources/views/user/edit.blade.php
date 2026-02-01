@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>EDITAR USUARIO</title>
+    <title>EDITAR USUÁRIO</title>
 </head>
 <body>
 <form action="{{ route('users.update', $user->id) }}" method="post">
