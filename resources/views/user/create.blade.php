@@ -13,5 +13,9 @@
         <input type="password" name="password" placeholder="Senha:" id="password">
         <button type="submit">CRIAR</button>
     </form>
+
+    <a href="{{ route('users.index') }}">
+        <button>VOLTAR</button>
+    </a>
 </body>
 </html>

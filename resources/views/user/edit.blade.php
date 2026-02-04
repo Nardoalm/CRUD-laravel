@@ -14,5 +14,9 @@
     <input type="email" name="email" placeholder="Email:" id="email">
     <button type="submit">ATUALIZAR</button>
 </form>
+
+<a href="{{ route('users.index') }}">
+    <button>VOLTAR</button>
+</a>
 </body>
 </html>
